@@ -1,0 +1,7 @@
+echo "# aicritiquetool" >> README.md
+git init
+git add README.md
+git commit -m "Masterstroke Studio"
+git branch -M main
+git remote add origin https://github.com/zMasterstrokeStudio/aicritiquetool.git
+git push -u origin main
